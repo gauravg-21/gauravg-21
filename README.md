@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Gaurav
 
-<!--
-**gauravg-21/gauravg-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Power systems researcher at NTU Singapore, learning to apply machine learning to the electrical grid.
 
-Here are some ideas to get you started:
+- **Working on:** grid disturbances, synthetic inertia and renewable integration
+- **Currently learning:** Python, machine learning and deep learning
+- **Goal:** ML for power systems (forecasting, disturbance detection, grid stability)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+**Power systems:** MATLAB/Simulink, PSCAD, PowerFactory, ETAP, OPAL-RT
+**Learning:** Python, NumPy, pandas, scikit-learn, Git
+
+## Projects
+- [ml-learning-journey](https://github.com/gauravg-21/ml-learning-journey): notes, exercises and projects from my AI/ML learning path
