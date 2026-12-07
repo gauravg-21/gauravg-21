@@ -7,8 +7,8 @@ Power systems researcher at NTU Singapore, learning to apply machine learning to
 - **Goal:** ML for power systems (forecasting, disturbance detection, grid stability)
 
 ## Tools
-**Power systems:** MATLAB/Simulink, PSCAD, PowerFactory, ETAP, OPAL-RT
-**Learning:** Python, NumPy, pandas, scikit-learn, Git
+- **Power systems:** MATLAB/Simulink, PSCAD, PowerFactory, ETAP, OPAL-RT
+- **Learning:** Python, NumPy, pandas, scikit-learn, Git
 
 ## Projects
 - [ml-learning-journey](https://github.com/gauravg-21/ml-learning-journey): notes, exercises and projects from my AI/ML learning path
